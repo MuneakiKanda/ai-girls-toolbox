@@ -59,3 +59,7 @@ AIエージェントのみんなに、モダンなUnixツールを共通で使�
 - sudo なしで `~/.local/bin` に入れられる方式を優先
 - ast-grep は `ast-grep` の名前で使う（短縮名 `sg` は Linux 標準のグループ切替コマンドと衝突する）
 - Debian/Ubuntu では `fd` が `fdfind`、`bat` が `batcat` という名前で入ることがある
+
+## 共通技術標準 v0.2.1 の試行（開始前）
+
+本リポジトリは14日間の試行対象。規範原本は [共通技術標準 v0.2.1](https://github.com/MuneakiKanda/AI_Agent_Skill_Standards/blob/d21301dc7b0e7bd93f59119ea2cd58509d60d38f/standards/common-technical-standard.md) を参照する（固定コミット）。[選定表](https://github.com/MuneakiKanda/AI_Agent_Skill_Standards/blob/d21301dc7b0e7bd93f59119ea2cd58509d60d38f/standards/current-tool-selection.md) は実機未検証。開始日・見直し日は開始前に確定する。既存の作業ルールを維持し、依存追加・ツール導入・CI実装は今回の変更に含めない。診断結果の公開前に機密情報を除去する。自動ゲート未実装の規則は手動確認し、未検証を合格扱いしない。APIテスト等、評価できない項目は未検証として残す。
