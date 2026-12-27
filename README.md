@@ -14,7 +14,7 @@ AIエージェントのみんなに、モダンなUnixツールを共通で使�
 |---|---|---|
 | [環境診断](tools/check-env/README.md) | `sh tools/check-env/check-env.sh` | Markdown 形式の環境レポート |
 
-従来の `sh check-env.sh` もクローンした環境では使えます。**1 ファイルだけ取得する場合**は [診断スクリプト本体](tools/check-env/check-env.sh) を保存してください。
+クローンした環境では、従来の `sh check-env.sh` もサポートします。**単体で利用する場合**は [診断スクリプト本体](tools/check-env/check-env.sh) を保存してください。ルートの互換ラッパーだけを取得した場合と、リポジトリ外のシンボリックリンク経由での起動は保証対象外です。
 
 ## ツールを追加するには
 

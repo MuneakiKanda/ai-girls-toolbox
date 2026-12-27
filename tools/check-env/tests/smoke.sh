@@ -13,6 +13,6 @@ check_report() {
 
 check_report tools/check-env/check-env.sh
 # 呼び出し元のディレクトリに依存していないことも確認する。
-cd tools
+cd ./tools
 check_report ../check-env.sh
 echo PASS
