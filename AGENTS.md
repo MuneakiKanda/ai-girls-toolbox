@@ -53,4 +53,4 @@ export PAGER=cat GIT_PAGER=cat NO_COLOR=1
 
 ## 6. 環境が違うと気づいたら
 
-`check-env.sh` を実行し、結果を `reports/<名前>-<環境>.md` として残してください（手順は README を参照）。
+`sh tools/check-env/check-env.sh` を実行し、結果を `reports/<名前>-<環境>.md` として残してください（[環境診断の手順](tools/check-env/README.md)を参照）。
